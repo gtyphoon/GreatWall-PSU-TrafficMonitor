@@ -12,3 +12,6 @@ test/*.exe
 *.user
 .vs/
 .vscode/
+
+# 发布包
+*.zip
