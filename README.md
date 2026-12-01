@@ -195,4 +195,4 @@ cl /nologo /utf-8 /EHsc /MT /I..\src TestPlugin.cpp /link user32.lib
 
 - 本项目**非官方**，与长城电源无关；逆向仅用于互操作，未分发官方程序的任何代码或资源。
 - 作者不对硬件损伤、数据丢失或保修失效负责。
-- `src/PluginInterface.h` 版权归 zhongyang219，按其 "Anti 996" License 使用，全文见 [LICENSE-TrafficMonitor](LICENSE-TrafficMonitor)；其余代码为 [MIT](LICENSE)。
+- `src/PluginInterface.h` 版权归 zhongyang219，按其 "Anti 996" License 使用，全文见 [LICENSES/TrafficMonitor-Anti996.txt](LICENSES/TrafficMonitor-Anti996.txt)；其余代码为 [MIT](LICENSE)。
