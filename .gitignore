@@ -1,0 +1,14 @@
+# ---- 编译产物 ----
+*.obj
+*.lib
+*.exp
+*.dll
+*.pdb
+
+# 冒烟测试用的 .exe 属于本机产物
+test/*.exe
+
+# ---- 其它 ----
+*.user
+.vs/
+.vscode/
