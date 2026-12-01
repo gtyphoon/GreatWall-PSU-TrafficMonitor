@@ -189,7 +189,7 @@ cl /nologo /utf-8 /EHsc /MT /I..\src TestPlugin.cpp /link user32.lib
 | 读状态 | 发 `00 AA 7E 82 00 00 00`，收 `00 AA 7E 81 ...` |
 | 字段（小端 u32） | Vin@4、Iin@8(/1024)、Pin@12、RPM@16、+5V@21(/102.79)、+12V@25(/80.46)、+5Vsb@29(/102.85)、+3.3V@33(/102.99)、-12V@37(/43.26)、Temp@41、kWh@45(/6000) |
 
-完整协议（含写命令、分步下发规则、各种坑）见姊妹项目 **FanControl.GreatWallPsu** 的 `docs/protocol.md`。
+完整协议（含写命令、分步下发规则、各种坑）见姊妹项目 [FanControl.GreatWallPsu 的 docs/protocol.md](https://github.com/gtyphoon/FanControl.GreatWallPsu/blob/main/docs/protocol.md)。
 
 ## 免责声明
 
