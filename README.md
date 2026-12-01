@@ -1,6 +1,8 @@
-# GwPsuTrafficMonitor
+# GwPsuTrafficMonitor — 长城 GW-EPS750SC 电源监控插件（TrafficMonitor）
 
 把**长城（Great Wall）GW-EPS750SC** 电源的 USB HID 监控口读到的实时参数，做成 [TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) 的显示项目——输入电压 / 电流 / 功率 / 风扇转速 / 温度 / 五路输出电压 / 累计电量，可以放主窗口，也可以放任务栏。
+
+**适用机型：长城 GW-EPS750SC（额定 750 W，带 USB 监控线的版本）**。设备标识 VID `0x04D8` / PID `0x003F`，Product String `GreatWall HID Device`。
 
 显示哪些、什么顺序、怎么拼成一行，全部由你在插件选项里自己定。
 
@@ -15,10 +17,21 @@
 | 项 | 值 |
 | --- | --- |
 | 宿主 | TrafficMonitor 1.8.6 **x64**（插件接口 API v7，x64 原生 DLL） |
-| 电源 | 长城 GW-EPS750SC（带 USB 监控线；VID `0x04D8` / PID `0x003F`） |
+| 电源型号 | **长城 GW-EPS750SC**（750 W，带 USB 监控线；VID `0x04D8` / PID `0x003F`） |
+| 接口 | 厂商自定义 HID（UsagePage `0xFF00` / Usage `0x0001`），65 字节定长报文 |
 | 产物 | `GwPsuTrafficMonitor.dll`（`/MT` 静态链接，不需要 VC 运行库） |
 
 **插件是只读的**：只发读帧，不写任何设定，不会改风扇转速，也不会清零累计电量。
+
+### 换了个型号还能用吗
+
+本插件只针对上面的机型做了实机验证。别的长城型号要看有没有同一个 USB 监控口：
+
+1. 电源有没有那根 USB 线，设备管理器里是否能找到 `GreatWall HID Device`；
+2. VID/PID 是否为 `04D8` / `003F`；
+3. 数据是否合理（Vin 200~240、+12V 11.5~12.5、温度 20~50 ℃ 这种量级）。
+
+如果只是显示、不做任何写入，就算型号不同也可以先装上看看读数靠不靠谱——插件不发写命令，最坏情况就是读不出数或数字不合理。风格不同、无 USB 口的电源**不适用**。
 
 ## 安装
 
